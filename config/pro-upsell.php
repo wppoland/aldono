@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 49,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'The features below ship in the current PRO 0.6.0 release.',
-        'pl' => 'Poniższe funkcje są dostępne w bieżącym wydaniu PRO 0.6.0.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Conditional logic', 'desc' => 'Show or hide product options depending on the customer\'s earlier choices, with rules set in the product data panel.'],
