@@ -1,6 +1,6 @@
 === Aldono - Product Options for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, product options, product addons, extra fields, custom product fields
+Tags: product addons, woocommerce product addons, woocommerce product options, woocommerce product fields, extra product options
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
