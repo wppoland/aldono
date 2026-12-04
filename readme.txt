@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.6.7
+Stable tag: 1.6.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -132,11 +132,14 @@ Aldono is fully translatable and ships the `aldono.pot` template. Translations a
 
 == Privacy ==
 
-Aldono stores its settings and each product's option definitions in your WordPress database, and keeps a shopper's chosen options in the WooCommerce cart and on the order line item; it sets no cookies of its own and sends no data off-site.
+Aldono stores its settings and each product's option definitions in your WordPress database, and keeps a shopper's chosen options in the WooCommerce cart and on the order line item; it sets no cookies of its own and sends no data off-site. Deleting the plugin removes its options and the PRO notice dismissal user meta. The option definitions you set on products (the `_addons_definitions` product meta) are your own store configuration, and the options shoppers chose (order line item meta, including any text they typed) are part of the order, so both stay in the database.
 
 Full details: [plogins.com/aldono/privacy/](https://plogins.com/aldono/privacy/)
 
 == Changelog ==
+
+= 1.6.8 =
+* Fixed: the readme and privacy notes now say that product option definitions and the options chosen on order lines stay after the plugin is deleted.
 
 = 1.6.7 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
