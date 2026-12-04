@@ -130,6 +130,12 @@ Aldono does not connect to any external services. It sends no data off your site
 
 Aldono is fully translatable and ships the `aldono.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Aldono stores its settings and each product's option definitions in your WordPress database, and keeps a shopper's chosen options in the WooCommerce cart and on the order line item; it sets no cookies of its own and sends no data off-site.
+
+Full details: [plogins.com/aldono/privacy/](https://plogins.com/aldono/privacy/)
+
 == Changelog ==
 
 = 1.6.7 =
